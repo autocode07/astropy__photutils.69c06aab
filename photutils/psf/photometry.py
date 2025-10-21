@@ -646,6 +646,7 @@ class IterativelySubtractedPSFPhotometry(BasicPSFPhotometry):
 
     @property
     def niters(self):
+        """TODO: Implement this function"""
         return self._niters
 
     @niters.setter
